@@ -32,7 +32,7 @@ If this repository has helped you, please give it a ⭐ to show your support! Yo
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/CloudWithVarJosh/CKA-Certification-Course-2025.git
+git clone https://github.com/AbdulAziz-uk/kubernetes-complete-tutorial.git
 ```
 2. **Navigate to the folder for the corresponding day:**
 
@@ -41,6 +41,6 @@ cd CKA-Certification-Course-2025/Day1
 ```
 ##  Stay Connected!  
 
-- Follow me on **[LinkedIn: Varun Joshi](https://www.linkedin.com/in/varun-joshi-2b516752/)**  
-- Subscribe to my **[YouTube Channel: Cloud With VarJosh](https://www.youtube.com/@CloudWithVarJosh)**  
-- Explore the Repository on **[GitHub](https://github.com/CloudWithVarJosh/CKA-Certification-Course-2025)**  
+- Follow me on **[LinkedIn: AbdulAziz](https://www.linkedin.com/in/abdulazizuk/)**  
+- Subscribe to my **[YouTube Channel: Way to Cloud](https://www.youtube.com/@waytocloud)**  
+- Explore the Repository on **[GitHub](https://github.com/AbdulAziz-uk/kubernetes-complete-tutorial)**  
